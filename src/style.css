@@ -10,3 +10,5 @@ article { background: white; border-radius: 16px; padding: 20px; box-shadow: 0 1
 h3 { font-size: 1.5rem; margin: 0 0 12px; color: #1b2a6b; }
 ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 time { display: inline-block; width: 3.5em; font-weight: 600; color: #3b2fd1; }
+.menu { display: flex; flex-wrap: wrap; gap: 16px; margin: 0 0 40px; }
+.menu a { color: #3b2fd1; font-weight: 600; text-decoration: none; }
